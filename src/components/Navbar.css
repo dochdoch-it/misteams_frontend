@@ -1,0 +1,32 @@
+.submenu-right .ant-menu-sub {
+  left: auto !important;
+  right: 0 !important;
+}
+
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none !important;
+  }
+  .mobile-menu-btn {
+    display: inline-flex !important;
+  }
+}
+
+.ant-menu-horizontal > .ant-menu-item:hover {
+  color: #00fc04 !important;
+}
+
+.ant-menu-submenu-title:hover {
+  color: #00fc04 !important;
+}
+.signup-btn {
+  background-color: #00c807 !important;
+  color: white !important;
+  border-radius: 6px !important;
+  border: none !important;
+}
+.signup-btn:hover {
+  background-color: #00fc04 !important;
+  color: white !important;
+  border: none !important;
+}

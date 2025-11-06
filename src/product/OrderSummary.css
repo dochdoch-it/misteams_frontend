@@ -1,0 +1,55 @@
+.order-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Header Section */
+.order-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.order-header-title {
+  margin-bottom: 8px !important;
+}
+
+.order-header-subtitle {
+  color: rgba(0, 0, 0, 0.45);
+}
+
+/* Steps */
+.order-steps {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+/* Product Card */
+.product-card {
+  margin-bottom: 24px;
+}
+
+.product-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.price-column {
+  text-align: right;
+}
+
+/* Order Summary Card */
+.order-summary-card {
+  margin-bottom: 24px;
+}
+
+/* Info Cards */
+.info-card {
+  height: 100%;
+}
+
+/* Map Button */
+.map-button {
+  padding: 0;
+  margin-top: 8px;
+}
